@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>台灣百岳純徒步一筆書 96天</name>
+<description>富貴角燈塔 → 鵝鑾鼻燈塔，全程約 1,246 km，100 座百岳。圖層依九大段分組；連線為山峰順序示意線，非實際步道軌跡。座標來源：Wikidata / OpenStreetMap。</description>
+<Style id="line-sec-0"><LineStyle><color>ff808080</color><width>4</width></LineStyle></Style>
+<Style id="pin-sec-0"><IconStyle><color>ff808080</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="line-sec-1"><LineStyle><color>ff0000ff</color><width>4</width></LineStyle></Style>
+<Style id="pin-sec-1"><IconStyle><color>ff0000ff</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="line-sec-2"><LineStyle><color>ff00a5ff</color><width>4</width></LineStyle></Style>
+<Style id="pin-sec-2"><IconStyle><color>ff00a5ff</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="line-sec-3"><LineStyle><color>ff00d7ff</color><width>4</width></LineStyle></Style>
+<Style id="pin-sec-3"><IconStyle><color>ff00d7ff</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="line-sec-4"><LineStyle><color>ff00ff00</color><width>4</width></LineStyle></Style>
+<Style id="pin-sec-4"><IconStyle><color>ff00ff00</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="line-sec-5"><LineStyle><color>ffffff00</color><width>4</width></LineStyle></Style>
+<Style id="pin-sec-5"><IconStyle><color>ffffff00</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="line-sec-6"><LineStyle><color>ffff0000</color><width>4</width></LineStyle></Style>
+<Style id="pin-sec-6"><IconStyle><color>ffff0000</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="line-sec-7"><LineStyle><color>ffff00ff</color><width>4</width></LineStyle></Style>
+<Style id="pin-sec-7"><IconStyle><color>ffff00ff</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="line-sec-8"><LineStyle><color>ff808080</color><width>4</width></LineStyle></Style>
+<Style id="pin-sec-8"><IconStyle><color>ff808080</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Folder>
+<name>序章｜北端公路起步段：富貴角燈塔 ➔ 大雪山森林遊樂區（D1 ～ D9）</name>
+<description>由台灣極北點富貴角燈塔出發，沿西濱公路南下，經淡水、桃園、新竹、苗栗、台中豐原至東勢，沿大雪山林道（200號林道）一路拔升至海拔 2,560m 小雪山資訊站。 補給：東勢區（大雪山林道 0K）採買整備</description>
+<Placemark><name>序章路線示意</name><styleUrl>#line-sec-0</styleUrl><LineString><tessellate>1</tessellate><coordinates>121.5367247,25.2985307,0 121.078055555,24.336666666,0</coordinates></LineString></Placemark>
+<Placemark><name>起點｜富貴角燈塔（D1）</name><description>台灣本島極北點，一筆書起點。</description><styleUrl>#pin-sec-0</styleUrl><Point><coordinates>121.5367247,25.2985307,0</coordinates></Point></Placemark>
+</Folder>
+<Folder>
+<name>第一大段｜雪山山脈大橫貫：大雪山 ➔ 雪西 ➔ 翠池 ➔ 聖稜 ➔ 四秀 ➔ 武陵（D10 ～ D21）</name>
+<description>逆走雪山西稜零折返直通翠池，順登雪劍、志佳陽、雪山主東，沿聖稜線橫掃大霸群峰，由秀霸線接武陵四秀，順降武陵農場。 補給：武陵農場（D20 抵達，D21 補給整休）</description>
+<Placemark><name>第一大段路線示意</name><styleUrl>#line-sec-1</styleUrl><LineString><tessellate>1</tessellate><coordinates>121.5367247,25.2985307,0 121.078055555,24.336666666,0 121.12138889,24.33083333,0 121.14055556,24.35944444,0 121.175,24.381944444,0 121.200555555,24.340833333,0 121.187383,24.306592,0 121.20027778,24.34083333,0 121.25055556,24.35777778,0 121.23,24.383333333,0 121.272,24.3887,0 121.2404,24.41473889,0 121.258055555,24.466111111,0 121.25138889,24.45555556,0 121.244147,24.470058,0 121.216111111,24.459444444,0 121.27,24.43,0 121.28815,24.431111,0 121.321583,24.451211,0 121.305,24.4325,0 121.4175,24.380277777,0</coordinates></LineString></Placemark>
+<Placemark><name>001 中雪山 3173m（D11）</name><description>第 001 座百岳｜海拔 3173 m｜輕裝來回
+D11：26K工寮 ➔ 中雪山 ➔ 匹匹達鞍部 ➔ 大雪山（14 km，8.0 hrs）
+當晚：大雪山水池營地</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.078055555,24.336666666,3173</coordinates></Point></Placemark>
+<Placemark><name>002 大雪山 3530m（D11）</name><description>第 002 座百岳｜海拔 3530 m｜順路登頂
+D11：26K工寮 ➔ 中雪山 ➔ 匹匹達鞍部 ➔ 大雪山（14 km，8.0 hrs）
+當晚：大雪山水池營地</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.12138889,24.33083333,3530</coordinates></Point></Placemark>
+<Placemark><name>003 頭鷹山 3510m（D12）</name><description>第 003 座百岳｜海拔 3510 m｜順路登頂
+D12：大雪山營地 ➔ 頭鷹山 ➔ 火石山 ➔ 翠池山屋（12 km，8.0 hrs）
+當晚：翠池山屋/營地</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.14055556,24.35944444,3510</coordinates></Point></Placemark>
+<Placemark><name>004 火石山 3310m（D12）</name><description>第 004 座百岳｜海拔 3310 m｜輕裝來回
+D12：大雪山營地 ➔ 頭鷹山 ➔ 火石山 ➔ 翠池山屋（12 km，8.0 hrs）
+當晚：翠池山屋/營地</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.175,24.381944444,3310</coordinates></Point></Placemark>
+<Placemark><name>005 大劍山 3594m（D13）</name><description>第 005 座百岳｜海拔 3594 m｜順路登頂
+D13：翠池山屋 ➔ 完美谷 ➔ 大劍山 ➔ 油婆蘭營地（9 km，6.5 hrs）
+當晚：油婆蘭營地/避難山屋</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.200555555,24.340833333,3594</coordinates></Point></Placemark>
+<Placemark><name>006 佳陽山 3314m（D14）</name><description>第 006 座百岳｜海拔 3314 m｜輕裝來回
+D14：油婆蘭營地 ➔ 佳陽山 ➔ 劍山（小劍山）➔ 油婆蘭營地（14 km，9.5 hrs）
+當晚：油婆蘭營地</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.187383,24.306592,3314</coordinates></Point></Placemark>
+<Placemark><name>007 劍山（小劍山） 3253m（D14）</name><description>第 007 座百岳｜海拔 3253 m｜輕裝來回
+D14：油婆蘭營地 ➔ 佳陽山 ➔ 劍山（小劍山）➔ 油婆蘭營地（14 km，9.5 hrs）
+當晚：油婆蘭營地</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.20027778,24.34083333,3253</coordinates></Point></Placemark>
+<Placemark><name>008 志佳陽大山 3345m（D15）</name><description>第 008 座百岳｜海拔 3345 m｜輕裝來回
+D15：油婆蘭 ➔ 完美谷 ➔ 雪山主南鞍 ➔ 志佳陽大山 ➔ 雪山南稜營地（13 km，8.0 hrs）
+當晚：雪山南稜營地（主南鞍附近）</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.25055556,24.35777778,3345</coordinates></Point></Placemark>
+<Placemark><name>009 雪山主峰 3886m（D16）</name><description>第 009 座百岳｜海拔 3886 m｜順路登頂
+D16：南稜營地 ➔ 雪山主峰 ➔ 雪山東峰 ➔ 聖稜線 ➔ 雪山北峰 ➔ 雪北山屋（11 km，7.5 hrs）
+當晚：雪山北峰山屋</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.23,24.383333333,3886</coordinates></Point></Placemark>
+<Placemark><name>010 雪山東峰 3150m（D16）</name><description>第 010 座百岳｜海拔 3150 m｜輕裝來回
+D16：南稜營地 ➔ 雪山主峰 ➔ 雪山東峰 ➔ 聖稜線 ➔ 雪山北峰 ➔ 雪北山屋（11 km，7.5 hrs）
+當晚：雪山北峰山屋</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.272,24.3887,3150</coordinates></Point></Placemark>
+<Placemark><name>011 雪山北峰 3703m（D16）</name><description>第 011 座百岳｜海拔 3703 m｜順路登頂
+D16：南稜營地 ➔ 雪山主峰 ➔ 雪山東峰 ➔ 聖稜線 ➔ 雪山北峰 ➔ 雪北山屋（11 km，7.5 hrs）
+當晚：雪山北峰山屋</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.2404,24.41473889,3703</coordinates></Point></Placemark>
+<Placemark><name>012 大霸尖山 3492m（D18）</name><description>第 012 座百岳｜海拔 3492 m｜輕裝來回
+D18：霸南山屋 ➔ 大霸尖山 ➔ 小霸尖山 ➔ 伊澤山 ➔ 加利山 ➔ 霸南山屋（15 km，7.5 hrs）
+當晚：霸南山屋</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.258055555,24.466111111,3492</coordinates></Point></Placemark>
+<Placemark><name>013 小霸尖山 3418m（D18）</name><description>第 013 座百岳｜海拔 3418 m｜輕裝來回
+D18：霸南山屋 ➔ 大霸尖山 ➔ 小霸尖山 ➔ 伊澤山 ➔ 加利山 ➔ 霸南山屋（15 km，7.5 hrs）
+當晚：霸南山屋</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.25138889,24.45555556,3418</coordinates></Point></Placemark>
+<Placemark><name>014 伊澤山 3297m（D18）</name><description>第 014 座百岳｜海拔 3297 m｜輕裝來回
+D18：霸南山屋 ➔ 大霸尖山 ➔ 小霸尖山 ➔ 伊澤山 ➔ 加利山 ➔ 霸南山屋（15 km，7.5 hrs）
+當晚：霸南山屋</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.244147,24.470058,3297</coordinates></Point></Placemark>
+<Placemark><name>015 加利山 3112m（D18）</name><description>第 015 座百岳｜海拔 3112 m｜輕裝來回
+D18：霸南山屋 ➔ 大霸尖山 ➔ 小霸尖山 ➔ 伊澤山 ➔ 加利山 ➔ 霸南山屋（15 km，7.5 hrs）
+當晚：霸南山屋</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.216111111,24.459444444,3112</coordinates></Point></Placemark>
+<Placemark><name>016 品田山 3524m（D19）</name><description>第 016 座百岳｜海拔 3524 m｜順路登頂
+D19：霸南山屋 ➔ 秀霸線 ➔ 品田斷崖 ➔ 品田山 ➔ 池有山 ➔ 桃山山屋（8 km，7.0 hrs）
+當晚：桃山山屋</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.27,24.43,3524</coordinates></Point></Placemark>
+<Placemark><name>017 池有山 3303m（D19）</name><description>第 017 座百岳｜海拔 3303 m｜順路登頂
+D19：霸南山屋 ➔ 秀霸線 ➔ 品田斷崖 ➔ 品田山 ➔ 池有山 ➔ 桃山山屋（8 km，7.0 hrs）
+當晚：桃山山屋</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.28815,24.431111,3303</coordinates></Point></Placemark>
+<Placemark><name>018 喀拉業山 3133m（D20）</name><description>第 018 座百岳｜海拔 3133 m｜輕裝來回
+D20：桃山山屋 ➔ 喀拉業山 ➔ 桃山 ➔ 陡降出武陵農場（12 km，7.5 hrs）
+當晚：武陵農場賓館/露營區</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.321583,24.451211,3133</coordinates></Point></Placemark>
+<Placemark><name>019 桃山 3325m（D20）</name><description>第 019 座百岳｜海拔 3325 m｜順路登頂
+D20：桃山山屋 ➔ 喀拉業山 ➔ 桃山 ➔ 陡降出武陵農場（12 km，7.5 hrs）
+當晚：武陵農場賓館/露營區</description><styleUrl>#pin-sec-1</styleUrl><Point><coordinates>121.305,24.4325,3325</coordinates></Point></Placemark>
+</Folder>
+<Folder>
+<name>第二大段｜中央山脈北段：武陵 ➔ 北一 ➔ 死亡稜線 ➔ 北二 ➔ 鈴畢 ➔ 畢羊 ➔ 天祥（D22 ～ D31）</name>
+<description>由勝光上南湖群峰，橫渡險峻中央尖死亡稜線接北二段，於鈴鳴山頂卸重裝單攻閂山，續走鈴畢縱走省下50km公路，畢羊連走下慈恩，沿台8線長下坡直達天祥商圈。 補給：天祥商圈（D30 抵達，D31 補給整休）</description>
+<Placemark><name>第二大段路線示意</name><styleUrl>#line-sec-2</styleUrl><LineString><tessellate>1</tessellate><coordinates>121.305,24.4325,0 121.4175,24.380277777,0 121.43722222,24.38361111,0 121.4507,24.3659,0 121.4834,24.349,0 121.4394,24.3618,0 121.4346,24.3478,0 121.440555555,24.338888888,0 121.41,24.3,0 121.3898579,24.2904781,0 121.38194444,24.25861111,0 121.309889,24.259056,0 121.351666666,24.244444444,0 121.347222222,24.213611111,0 121.37166667,24.21,0 121.46638889,24.09916667,0</coordinates></LineString></Placemark>
+<Placemark><name>020 審馬陣山 3141m（D23）</name><description>第 020 座百岳｜海拔 3141 m｜順路登頂
+D23：雲稜山屋 ➔ 審馬陣山 ➔ 南湖北山 ➔ 五岩峰 ➔ 南湖圈谷（7 km，5.5 hrs）
+當晚：南湖下圈谷山屋/營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.4175,24.380277777,3141</coordinates></Point></Placemark>
+<Placemark><name>021 南湖北山 3536m（D23）</name><description>第 021 座百岳｜海拔 3536 m｜順路登頂
+D23：雲稜山屋 ➔ 審馬陣山 ➔ 南湖北山 ➔ 五岩峰 ➔ 南湖圈谷（7 km，5.5 hrs）
+當晚：南湖下圈谷山屋/營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.43722222,24.38361111,3536</coordinates></Point></Placemark>
+<Placemark><name>022 南湖大山東峰 3632m（D24）</name><description>第 022 座百岳｜海拔 3632 m｜輕裝來回
+D24：南湖圈谷 ➔ 南湖東峰 ➔ 陶塞峰 ➔ 馬比杉山 ➔ 原路回圈谷（13 km，8.0 hrs）
+當晚：南湖下圈谷山屋/營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.4507,24.3659,3632</coordinates></Point></Placemark>
+<Placemark><name>023 馬比杉山 3211m（D24）</name><description>第 023 座百岳｜海拔 3211 m｜輕裝來回
+D24：南湖圈谷 ➔ 南湖東峰 ➔ 陶塞峰 ➔ 馬比杉山 ➔ 原路回圈谷（13 km，8.0 hrs）
+當晚：南湖下圈谷山屋/營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.4834,24.349,3211</coordinates></Point></Placemark>
+<Placemark><name>024 南湖大山主峰 3742m（D25）</name><description>第 024 座百岳｜海拔 3742 m｜順路登頂
+D25：南湖圈谷 ➔ 南湖大山主峰 ➔ 南湖南峰 ➔ 巴巴山 ➔ 中央尖溪木屋（11 km，8.0 hrs）
+當晚：中央尖溪木屋/營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.4394,24.3618,3742</coordinates></Point></Placemark>
+<Placemark><name>025 南湖大山南峰 3475m（D25）</name><description>第 025 座百岳｜海拔 3475 m｜順路登頂
+D25：南湖圈谷 ➔ 南湖大山主峰 ➔ 南湖南峰 ➔ 巴巴山 ➔ 中央尖溪木屋（11 km，8.0 hrs）
+當晚：中央尖溪木屋/營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.4346,24.3478,3475</coordinates></Point></Placemark>
+<Placemark><name>026 巴巴山 3449m（D25）</name><description>第 026 座百岳｜海拔 3449 m｜輕裝來回
+D25：南湖圈谷 ➔ 南湖大山主峰 ➔ 南湖南峰 ➔ 巴巴山 ➔ 中央尖溪木屋（11 km，8.0 hrs）
+當晚：中央尖溪木屋/營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.440555555,24.338888888,3449</coordinates></Point></Placemark>
+<Placemark><name>027 中央尖山 3705m（D26）</name><description>第 027 座百岳｜海拔 3705 m｜順路登頂
+D26：中央尖溪 ➔ 中央尖山 ➔ 【橫渡中央尖死亡稜線】➔ 甘薯峰 ➔ 甘薯南峰鞍部（10 km，8.5 hrs）
+當晚：甘薯南峰鞍部營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.41,24.3,3705</coordinates></Point></Placemark>
+<Placemark><name>028 甘薯峰 3158m（D26）</name><description>第 028 座百岳｜海拔 3158 m｜順路登頂
+D26：中央尖溪 ➔ 中央尖山 ➔ 【橫渡中央尖死亡稜線】➔ 甘薯峰 ➔ 甘薯南峰鞍部（10 km，8.5 hrs）
+當晚：甘薯南峰鞍部營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.3898579,24.2904781,3158</coordinates></Point></Placemark>
+<Placemark><name>029 無明山 3451m（D27）</name><description>第 029 座百岳｜海拔 3451 m｜順路登頂
+D27：甘薯南峰鞍部 ➔ 鬼門關斷崖 ➔ 無明山 ➔ 無明水池 ➔ 鈴鳴東鞍水池營地（8 km，7.0 hrs）
+當晚：鈴鳴東鞍/水池營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.38194444,24.25861111,3451</coordinates></Point></Placemark>
+<Placemark><name>030 閂山 3168m（D28）</name><description>第 030 座百岳｜海拔 3168 m｜輕裝來回
+D28：鈴鳴東鞍 ➔ 先上鈴鳴山頂卸包 ➔ 730林道單攻閂山 ➔ 登頂鈴鳴山 ➔ 鈴鳴南鞍（12 km，7.5 hrs）
+當晚：鈴鳴南鞍營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.309889,24.259056,3168</coordinates></Point></Placemark>
+<Placemark><name>031 鈴鳴山 3272m（D28）</name><description>第 031 座百岳｜海拔 3272 m｜順路登頂
+D28：鈴鳴東鞍 ➔ 先上鈴鳴山頂卸包 ➔ 730林道單攻閂山 ➔ 登頂鈴鳴山 ➔ 鈴鳴南鞍（12 km，7.5 hrs）
+當晚：鈴鳴南鞍營地</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.351666666,24.244444444,3272</coordinates></Point></Placemark>
+<Placemark><name>032 畢祿山 3371m（D29）</name><description>第 032 座百岳｜海拔 3371 m｜順路登頂
+D29：鈴鳴南鞍 ➔ 【鈴畢縱走】➔ 畢祿山 ➔ 鋸齒連峰 ➔ 羊頭山 ➔ 慈恩隧道口（11 km，8.5 hrs）
+當晚：慈恩果園/民宿（台8線 133.1K）</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.347222222,24.213611111,3371</coordinates></Point></Placemark>
+<Placemark><name>033 羊頭山 3035m（D29）</name><description>第 033 座百岳｜海拔 3035 m｜輕裝來回
+D29：鈴鳴南鞍 ➔ 【鈴畢縱走】➔ 畢祿山 ➔ 鋸齒連峰 ➔ 羊頭山 ➔ 慈恩隧道口（11 km，8.5 hrs）
+當晚：慈恩果園/民宿（台8線 133.1K）</description><styleUrl>#pin-sec-2</styleUrl><Point><coordinates>121.37166667,24.21,3035</coordinates></Point></Placemark>
+</Folder>
+<Folder>
+<name>第三大段｜奇萊東稜 ➔ 屏風 ➔ 合歡北西 ➔ 白姑 ➔ 松雪樓（D32 ～ D41）</name>
+<description>岳王亭起登逆走奇萊東稜，由奇萊北壁下切屏風山出大禹嶺，合歡北西下華岡紅香部落單攻白姑大山，沿翠峰切回台14甲收齊合歡主東石門，入住松雪樓大休整。 補給：松雪樓 / 合歡山莊（D40 抵達，D41 補給整休）</description>
+<Placemark><name>第三大段路線示意</name><styleUrl>#line-sec-3</styleUrl><LineString><tessellate>1</tessellate><coordinates>121.37166667,24.21,0 121.46638889,24.09916667,0 121.445903,24.124194,0 121.420936,24.079044,0 121.388055555,24.104722222,0 121.335,24.1178,0 121.341,24.1516,0 121.281666666,24.181666666,0 121.2478,24.1767,0 121.109,24.2026,0 121.27158333,24.14263889,0 121.28444444,24.1525,0 121.280833333,24.135833333,0 121.323,24.086,0</coordinates></LineString></Placemark>
+<Placemark><name>034 帕托魯山 3156m（D33）</name><description>第 034 座百岳｜海拔 3156 m｜輕裝來回
+D33：帕托魯三叉 ➔ 帕托魯山 ➔ 沼澤營地 ➔ 立霧主山 ➔ 廣寒宮營地（9 km，7.5 hrs）
+當晚：廣寒宮營地</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.46638889,24.09916667,3156</coordinates></Point></Placemark>
+<Placemark><name>035 立霧主山 3070m（D33）</name><description>第 035 座百岳｜海拔 3070 m｜順路登頂
+D33：帕托魯三叉 ➔ 帕托魯山 ➔ 沼澤營地 ➔ 立霧主山 ➔ 廣寒宮營地（9 km，7.5 hrs）
+當晚：廣寒宮營地</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.445903,24.124194,3070</coordinates></Point></Placemark>
+<Placemark><name>036 太魯閣大山 3283m（D34）</name><description>第 036 座百岳｜海拔 3283 m｜輕裝來回
+D34：廣寒宮 ➔ 平安池補水 ➔ 北鞍三叉 ➔ 太魯閣大山 ➔ 磐石中峰營地（9 km，8.0 hrs）
+當晚：磐石中峰營地</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.420936,24.079044,3283</coordinates></Point></Placemark>
+<Placemark><name>037 磐石山 3106m（D35）</name><description>第 037 座百岳｜海拔 3106 m｜順路登頂
+D35：磐石中峰 ➔ 磐石山 ➔ 鐵線斷崖 ➔ 奇萊北峰下月形池營地（8 km，6.5 hrs）
+當晚：月形池營地</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.388055555,24.104722222,3106</coordinates></Point></Placemark>
+<Placemark><name>038 奇萊主山北峰 3607m（D36）</name><description>第 038 座百岳｜海拔 3607 m｜順路登頂
+D36：月形池 ➔ 奇萊主山北峰 ➔ 【奇萊北壁下屏風】➔ 屏風山 ➔ 大禹嶺（10 km，8.5 hrs）
+當晚：大禹嶺民宿/旅社</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.335,24.1178,3607</coordinates></Point></Placemark>
+<Placemark><name>039 屏風山 3250m（D36）</name><description>第 039 座百岳｜海拔 3250 m｜順路登頂
+D36：月形池 ➔ 奇萊主山北峰 ➔ 【奇萊北壁下屏風】➔ 屏風山 ➔ 大禹嶺（10 km，8.5 hrs）
+當晚：大禹嶺民宿/旅社</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.341,24.1516,3250</coordinates></Point></Placemark>
+<Placemark><name>040 合歡山北峰 3422m（D37）</name><description>第 040 座百岳｜海拔 3422 m｜順路登頂
+D37：大禹嶺 ➔ 小風口 ➔ 合歡北峰 ➔ 合歡西峰 ➔ 【合歡西下華岡】➔ 紅香部落（16 km，8.5 hrs）
+當晚：紅香部落民宿</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.281666666,24.181666666,3422</coordinates></Point></Placemark>
+<Placemark><name>041 合歡山西峰 3145m（D37）</name><description>第 041 座百岳｜海拔 3145 m｜順路登頂
+D37：大禹嶺 ➔ 小風口 ➔ 合歡北峰 ➔ 合歡西峰 ➔ 【合歡西下華岡】➔ 紅香部落（16 km，8.5 hrs）
+當晚：紅香部落民宿</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.2478,24.1767,3145</coordinates></Point></Placemark>
+<Placemark><name>042 白姑大山 3341m（D38）</name><description>第 042 座百岳｜海拔 3341 m｜輕裝來回
+D38：紅香部落 ➔ 司晏池營地 ➔ 白姑大山 ➔ 司晏池營地（12 km，9.0 hrs）
+當晚：司晏池營地</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.109,24.2026,3341</coordinates></Point></Placemark>
+<Placemark><name>043 合歡山主峰 3417m（D40）</name><description>第 043 座百岳｜海拔 3417 m｜順路登頂
+D40：翠峰 ➔ 台14甲 ➔ 合歡主峰 ➔ 石門山 ➔ 合歡東峰 ➔ 松雪樓（12 km，7.0 hrs）
+當晚：松雪樓 / 合歡山莊</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.27158333,24.14263889,3417</coordinates></Point></Placemark>
+<Placemark><name>044 石門山 3237m（D40）</name><description>第 044 座百岳｜海拔 3237 m｜順路登頂
+D40：翠峰 ➔ 台14甲 ➔ 合歡主峰 ➔ 石門山 ➔ 合歡東峰 ➔ 松雪樓（12 km，7.0 hrs）
+當晚：松雪樓 / 合歡山莊</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.28444444,24.1525,3237</coordinates></Point></Placemark>
+<Placemark><name>045 合歡山東峰 3421m（D40）</name><description>第 045 座百岳｜海拔 3421 m｜順路登頂
+D40：翠峰 ➔ 台14甲 ➔ 合歡主峰 ➔ 石門山 ➔ 合歡東峰 ➔ 松雪樓（12 km，7.0 hrs）
+當晚：松雪樓 / 合歡山莊</description><styleUrl>#pin-sec-3</styleUrl><Point><coordinates>121.280833333,24.135833333,3421</coordinates></Point></Placemark>
+</Folder>
+<Folder>
+<name>第四大段｜奇萊主峰 ➔ 能高安東軍 ➔ 干卓萬群峰 ➔ 武界部落（D42 ～ D51）</name>
+<description>松雪樓入奇萊主峰橫渡卡羅樓斷崖，縱走能高安東軍水鹿草原，安東軍下萬大南溪底抓十勝稜線直上牧山池，橫越干卓萬斷崖與卓社十八連峰，出武界林道至武界部落。 補給：武界部落（D50 抵達，D51 補給整休）</description>
+<Placemark><name>第四大段路線示意</name><styleUrl>#line-sec-4</styleUrl><LineString><tessellate>1</tessellate><coordinates>121.280833333,24.135833333,0 121.323,24.086,0 121.2799,24.0603,0 121.286,24.0393,0 121.28583,24.03944,0 121.278136,23.965292,0 121.27194444,23.93805556,0 121.27472222,23.9075,0 121.264447,23.873483,0 121.16,23.862777777,0 121.185509,23.8518821,0 121.139028,23.876306,0 121.115,23.8342,0 121.23944444,23.72444444,0</coordinates></LineString></Placemark>
+<Placemark><name>046 奇萊主山 3560m（D42）</name><description>第 046 座百岳｜海拔 3560 m｜順路登頂
+D42：松雪樓 ➔ 奇萊登山口 ➔ 奇萊主山 ➔ 【橫渡卡羅樓斷崖】➔ 天池山莊（14 km，8.5 hrs）
+當晚：天池山莊</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.323,24.086,3560</coordinates></Point></Placemark>
+<Placemark><name>047 奇萊主山南峰 3358m（D43）</name><description>第 047 座百岳｜海拔 3358 m｜輕裝來回
+D43：天池山莊 ➔ 奇萊南峰 ➔ 南華山 ➔ 光被八表 ➔ 能高主峰 ➔ 台灣池營地（13 km，8.0 hrs）
+當晚：台灣池營地</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.2799,24.0603,3358</coordinates></Point></Placemark>
+<Placemark><name>048 南華山 3184m（D43）</name><description>第 048 座百岳｜海拔 3184 m｜輕裝來回
+D43：天池山莊 ➔ 奇萊南峰 ➔ 南華山 ➔ 光被八表 ➔ 能高主峰 ➔ 台灣池營地（13 km，8.0 hrs）
+當晚：台灣池營地</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.286,24.0393,3184</coordinates></Point></Placemark>
+<Placemark><name>049 能高山主峰 3262m（D43）</name><description>第 049 座百岳｜海拔 3262 m｜順路登頂
+D43：天池山莊 ➔ 奇萊南峰 ➔ 南華山 ➔ 光被八表 ➔ 能高主峰 ➔ 台灣池營地（13 km，8.0 hrs）
+當晚：台灣池營地</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.28583,24.03944,3262</coordinates></Point></Placemark>
+<Placemark><name>050 能高山南峰 3349m（D44）</name><description>第 050 座百岳｜海拔 3349 m｜順路登頂
+D44：台灣池 ➔ 能高南峰 ➔ 光頭山 ➔ 白石池營地（10 km，6.5 hrs）
+當晚：白石池水鹿營地</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.278136,23.965292,3349</coordinates></Point></Placemark>
+<Placemark><name>051 光頭山 3060m（D44）</name><description>第 051 座百岳｜海拔 3060 m｜順路登頂
+D44：台灣池 ➔ 能高南峰 ➔ 光頭山 ➔ 白石池營地（10 km，6.5 hrs）
+當晚：白石池水鹿營地</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.27194444,23.93805556,3060</coordinates></Point></Placemark>
+<Placemark><name>052 白石山 3110m（D45）</name><description>第 052 座百岳｜海拔 3110 m｜順路登頂
+D45：白石池 ➔ 白石山 ➔ 萬里池 ➔ 屯鹿池 ➔ 安東軍山 ➔ 安東軍三叉營地（11 km，8.0 hrs）
+當晚：安東軍三叉營地</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.27472222,23.9075,3110</coordinates></Point></Placemark>
+<Placemark><name>053 安東軍山 3068m（D45）</name><description>第 053 座百岳｜海拔 3068 m｜順路登頂
+D45：白石池 ➔ 白石山 ➔ 萬里池 ➔ 屯鹿池 ➔ 安東軍山 ➔ 安東軍三叉營地（11 km，8.0 hrs）
+當晚：安東軍三叉營地</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.264447,23.873483,3068</coordinates></Point></Placemark>
+<Placemark><name>054 牧山 3241m（D47）</name><description>第 054 座百岳｜海拔 3241 m｜順路登頂
+D47：牧山池 ➔ 牧山 ➔ 火山 ➔ 回牧山池拔營 ➔ 三叉營地 ➔ 干卓萬斷崖 ➔ 干卓萬山（11 km，8.0 hrs）
+當晚：干卓萬三叉營地</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.16,23.862777777,3241</coordinates></Point></Placemark>
+<Placemark><name>055 火山 3258m（D47）</name><description>第 055 座百岳｜海拔 3258 m｜輕裝來回
+D47：牧山池 ➔ 牧山 ➔ 火山 ➔ 回牧山池拔營 ➔ 三叉營地 ➔ 干卓萬斷崖 ➔ 干卓萬山（11 km，8.0 hrs）
+當晚：干卓萬三叉營地</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.185509,23.8518821,3258</coordinates></Point></Placemark>
+<Placemark><name>056 干卓萬山 3284m（D47）</name><description>第 056 座百岳｜海拔 3284 m｜輕裝來回
+D47：牧山池 ➔ 牧山 ➔ 火山 ➔ 回牧山池拔營 ➔ 三叉營地 ➔ 干卓萬斷崖 ➔ 干卓萬山（11 km，8.0 hrs）
+當晚：干卓萬三叉營地</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.139028,23.876306,3284</coordinates></Point></Placemark>
+<Placemark><name>057 卓社大山 3369m（D48）</name><description>第 057 座百岳｜海拔 3369 m｜順路登頂
+D48：三叉營地 ➔ 重裝橫越卓社十八連峰 ➔ 卓社大山 ➔ 卓社山下營地（9 km，8.5 hrs）
+當晚：卓社山下營地</description><styleUrl>#pin-sec-4</styleUrl><Point><coordinates>121.115,23.8342,3369</coordinates></Point></Placemark>
+</Folder>
+<Folder>
+<name>第五大段｜五八公路 ➔ 丹大六順 ➔ 順走南三段 ➔ 郡大西巒 ➔ 東埔溫泉（D52 ～ D62）</name>
+<description>枯水期沿濁水溪床平步30km五八公路至孫海橋，踢丹大林道登六順山直接往丹大山推進（經盧利拉駱山），順走南三段出無雙吊橋，順收郡大山走巒郡連稜下西巒大山出東埔溫泉。 補給：東埔溫泉（D61 抵達，D62 補給整休）</description>
+<Placemark><name>第五大段路線示意</name><styleUrl>#line-sec-5</styleUrl><LineString><tessellate>1</tessellate><coordinates>121.115,23.8342,0 121.23944444,23.72444444,0 121.211969,23.601114,0 121.196111111,23.579444444,0 121.15333333,23.58638889,0 121.08,23.64805556,0 121.0921,23.6267,0 121.05555556,23.59166667,0 120.9625,23.57722222,0 120.947222222,23.694166666,0 120.959444444,23.487777777,0</coordinates></LineString></Placemark>
+<Placemark><name>058 六順山 2999m（D54）</name><description>第 058 座百岳｜海拔 2999 m｜順路登頂
+D54：六分所 ➔ 七彩湖 ➔ 六順山 ➔ 宿六順山東南鞍部/關門古道口（20 km，8.5 hrs）
+當晚：六順山東南鞍部/關門古道營地</description><styleUrl>#pin-sec-5</styleUrl><Point><coordinates>121.23944444,23.72444444,2999</coordinates></Point></Placemark>
+<Placemark><name>059 丹大山 3325m（D55）</name><description>第 059 座百岳｜海拔 3325 m｜順路登頂
+D55：六順山鞍部 ➔ 翻越主脊 ➔ 丹大山 ➔ 盧利拉駱山 ➔ 丹大溪源營地（11 km，8.0 hrs）
+當晚：丹大溪源營地</description><styleUrl>#pin-sec-5</styleUrl><Point><coordinates>121.211969,23.601114,3325</coordinates></Point></Placemark>
+<Placemark><name>060 內嶺爾山 3275m（D56）</name><description>第 060 座百岳｜海拔 3275 m｜順路登頂
+D56：丹大溪源 ➔ 內嶺爾山 ➔ 義西請馬至山 ➔ 斷稜東西鞍 ➔ 東郡北鞍營地（12 km，8.0 hrs）
+當晚：東郡北鞍營地</description><styleUrl>#pin-sec-5</styleUrl><Point><coordinates>121.196111111,23.579444444,3275</coordinates></Point></Placemark>
+<Placemark><name>061 義西請馬至山 3245m（D56）</name><description>第 061 座百岳｜海拔 3245 m｜順路登頂
+D56：丹大溪源 ➔ 內嶺爾山 ➔ 義西請馬至山 ➔ 斷稜東西鞍 ➔ 東郡北鞍營地（12 km，8.0 hrs）
+當晚：東郡北鞍營地</description><styleUrl>#pin-sec-5</styleUrl><Point><coordinates>121.15333333,23.58638889,3245</coordinates></Point></Placemark>
+<Placemark><name>062 東巒大山 3468m（D57）</name><description>第 062 座百岳｜海拔 3468 m｜輕裝來回
+D57：東郡北鞍 ➔ 單攻東巒大山 ➔ 拔營登東郡大山 ➔ 櫧山 ➔ 櫧山北鞍營地（11 km，7.0 hrs）
+當晚：櫧山北鞍營地</description><styleUrl>#pin-sec-5</styleUrl><Point><coordinates>121.08,23.64805556,3468</coordinates></Point></Placemark>
+<Placemark><name>063 東郡大山 3619m（D57）</name><description>第 063 座百岳｜海拔 3619 m｜順路登頂
+D57：東郡北鞍 ➔ 單攻東巒大山 ➔ 拔營登東郡大山 ➔ 櫧山 ➔ 櫧山北鞍營地（11 km，7.0 hrs）
+當晚：櫧山北鞍營地</description><styleUrl>#pin-sec-5</styleUrl><Point><coordinates>121.0921,23.6267,3619</coordinates></Point></Placemark>
+<Placemark><name>064 無雙山 3245m（D58）</name><description>第 064 座百岳｜海拔 3245 m｜順路登頂
+D58：櫧山北鞍 ➔ 無雙山 ➔ 亞力士營地 ➔ 無雙吊橋 ➔ 郡大林道 45.3K 望鄉工作站（13 km，8.0 hrs）
+當晚：望鄉工作站（郡大林道 45.3K）</description><styleUrl>#pin-sec-5</styleUrl><Point><coordinates>121.05555556,23.59166667,3245</coordinates></Point></Placemark>
+<Placemark><name>065 郡大山 3265m（D59）</name><description>第 065 座百岳｜海拔 3265 m｜順路登頂
+D59：望鄉工作站 ➔ 郡大林道 32K 登山口 ➔ 望鄉山 ➔ 郡大山 ➔ 郡大山北鞍營地（17 km，6.5 hrs）
+當晚：郡大山北鞍營地</description><styleUrl>#pin-sec-5</styleUrl><Point><coordinates>120.9625,23.57722222,3265</coordinates></Point></Placemark>
+<Placemark><name>066 西巒大山 3081m（D60）</name><description>第 066 座百岳｜海拔 3081 m｜順路登頂
+D60：【巒郡縱走】郡大山 ➔ 清水山 ➔ 金子山 ➔ 西巒大山 ➔ 巒安堂牡丹園（11 km，8.0 hrs）
+當晚：巒安堂（牡丹園）廢棄工作站</description><styleUrl>#pin-sec-5</styleUrl><Point><coordinates>120.947222222,23.694166666,3081</coordinates></Point></Placemark>
+</Folder>
+<Folder>
+<name>第六大段｜東埔 ➔ 八通關藏糧 ➔ 玉山九峰 ➔ 八通關取糧 ➔ 馬博 ➔ 南二段 ➔ 新康 ➔ 向陽（D63 ～ D79）</name>
+<description>八通關預藏物資解決負重危機，越嶺圓峰完成玉山九峰（鹿山分日專攻），回八通關開箱自力補給，輕取八通關山連走馬博橫斷（馬布谷折返），續行南二段，新康岔路直轉布新營地單攻新康布拉克桑，出向陽遊樂區。 補給：八通關自力補給（D69） / 向陽利稻（D78 抵達，D79 補給整休）</description>
+<Placemark><name>第六大段路線示意</name><styleUrl>#line-sec-6</styleUrl><LineString><tessellate>1</tessellate><coordinates>120.947222222,23.694166666,0 120.959444444,23.487777777,0 120.957266666,23.47,0 120.9657,23.4708,0 120.933749,23.47186,0 120.917777777,23.475277777,0 120.958333333,23.446666666,0 120.9634,23.439,0 120.924856,23.430231,0 120.98055556,23.4525,0 121.009444444,23.490277777,0 121.05755,23.496788888,0 121.0672,23.5203,0 121.0325,23.548611111,0 121.1172,23.5216,0 121.173611,23.484722,0 121.195,23.468888888,0 121.0386,23.4738,0 121.015384,23.435529,0 121.02666667,23.40583333,0 120.998253,23.391261,0 120.9758,23.3537,0 121.0172,23.3481,0 121.078994,23.232814,0 121.1275,23.31638889,0 121.028888888,23.297222222,0 120.993,23.2842,0 120.959506,23.270797,0</coordinates></LineString></Placemark>
+<Placemark><name>067 玉山北峰 3858m（D65）</name><description>第 067 座百岳｜海拔 3858 m｜輕裝來回
+D65：圓峰出發 ➔ 玉山北峰 ➔ 台灣第一峰 玉山主峰 ➔ 玉山東峰 ➔ 回圓峰（9 km，7.5 hrs）
+當晚：圓峰山屋/營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.959444444,23.487777777,3858</coordinates></Point></Placemark>
+<Placemark><name>068 玉山主峰 3952m（D65）</name><description>第 068 座百岳｜海拔 3952 m｜順路登頂
+D65：圓峰出發 ➔ 玉山北峰 ➔ 台灣第一峰 玉山主峰 ➔ 玉山東峰 ➔ 回圓峰（9 km，7.5 hrs）
+當晚：圓峰山屋/營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.957266666,23.47,3952</coordinates></Point></Placemark>
+<Placemark><name>069 玉山東峰 3869m（D65）</name><description>第 069 座百岳｜海拔 3869 m｜輕裝來回
+D65：圓峰出發 ➔ 玉山北峰 ➔ 台灣第一峰 玉山主峰 ➔ 玉山東峰 ➔ 回圓峰（9 km，7.5 hrs）
+當晚：圓峰山屋/營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.9657,23.4708,3869</coordinates></Point></Placemark>
+<Placemark><name>070 玉山西峰 3518m（D66）</name><description>第 070 座百岳｜海拔 3518 m｜輕裝來回
+D66：圓峰 ➔ 玉山西峰 ➔ 玉山前峰 ➔ 玉山南峰 ➔ 東小南山 ➔ 回圓峰（14 km，8.5 hrs）
+當晚：圓峰山屋/營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.933749,23.47186,3518</coordinates></Point></Placemark>
+<Placemark><name>071 玉山前峰 3239m（D66）</name><description>第 071 座百岳｜海拔 3239 m｜輕裝來回
+D66：圓峰 ➔ 玉山西峰 ➔ 玉山前峰 ➔ 玉山南峰 ➔ 東小南山 ➔ 回圓峰（14 km，8.5 hrs）
+當晚：圓峰山屋/營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.917777777,23.475277777,3239</coordinates></Point></Placemark>
+<Placemark><name>072 玉山南峰 3844m（D66）</name><description>第 072 座百岳｜海拔 3844 m｜輕裝來回
+D66：圓峰 ➔ 玉山西峰 ➔ 玉山前峰 ➔ 玉山南峰 ➔ 東小南山 ➔ 回圓峰（14 km，8.5 hrs）
+當晚：圓峰山屋/營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.958333333,23.446666666,3844</coordinates></Point></Placemark>
+<Placemark><name>073 東小南山 3711m（D66）</name><description>第 073 座百岳｜海拔 3711 m｜輕裝來回
+D66：圓峰 ➔ 玉山西峰 ➔ 玉山前峰 ➔ 玉山南峰 ➔ 東小南山 ➔ 回圓峰（14 km，8.5 hrs）
+當晚：圓峰山屋/營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.9634,23.439,3711</coordinates></Point></Placemark>
+<Placemark><name>074 南玉山 3383m（D67）</name><description>第 074 座百岳｜海拔 3383 m｜輕裝來回
+D67：圓峰出發 ➔ 南玉山單攻日 ➔ 回圓峰休整備戰鹿山（9 km，5.5 hrs）
+當晚：圓峰山屋/營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.924856,23.430231,3383</coordinates></Point></Placemark>
+<Placemark><name>075 鹿山 2981m（D68）</name><description>第 075 座百岳｜海拔 2981 m｜輕裝來回
+D68：圓峰出發 ➔ 專心陡降 1,000m 單攻鹿山 ➔ 爬回圓峰山屋（10 km，8.5 hrs）
+當晚：圓峰山屋/營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.98055556,23.4525,2981</coordinates></Point></Placemark>
+<Placemark><name>076 八通關山 3335m（D69）</name><description>第 076 座百岳｜海拔 3335 m｜輕裝來回
+D69：圓峰 ➔ 八通關草原【自力開箱補給！】➔ 登八通關山 ➔ 秀姑坪 ➔ 秀姑巒山 ➔ 馬博山屋（14 km，8.5 hrs）
+當晚：馬博拉斯山屋</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.009444444,23.490277777,3335</coordinates></Point></Placemark>
+<Placemark><name>077 秀姑巒山 3805m（D69）</name><description>第 077 座百岳｜海拔 3805 m｜順路登頂
+D69：圓峰 ➔ 八通關草原【自力開箱補給！】➔ 登八通關山 ➔ 秀姑坪 ➔ 秀姑巒山 ➔ 馬博山屋（14 km，8.5 hrs）
+當晚：馬博拉斯山屋</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.05755,23.496788888,3805</coordinates></Point></Placemark>
+<Placemark><name>078 馬博拉斯山 3765m（D70）</name><description>第 078 座百岳｜海拔 3765 m｜順路登頂
+D70：馬博山屋 ➔ 馬博拉斯山 ➔ 盆駒山 ➔ 烏拉孟斷崖 ➔ 馬利加南山 ➔ 馬利加南東峰山屋（13 km，8.0 hrs）
+當晚：馬利加南東峰山屋</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.0672,23.5203,3765</coordinates></Point></Placemark>
+<Placemark><name>079 盆駒山 3022m（D70）</name><description>第 079 座百岳｜海拔 3022 m｜輕裝來回
+D70：馬博山屋 ➔ 馬博拉斯山 ➔ 盆駒山 ➔ 烏拉孟斷崖 ➔ 馬利加南山 ➔ 馬利加南東峰山屋（13 km，8.0 hrs）
+當晚：馬利加南東峰山屋</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.0325,23.548611111,3022</coordinates></Point></Placemark>
+<Placemark><name>080 馬利加南山 3546m（D70）</name><description>第 080 座百岳｜海拔 3546 m｜順路登頂
+D70：馬博山屋 ➔ 馬博拉斯山 ➔ 盆駒山 ➔ 烏拉孟斷崖 ➔ 馬利加南山 ➔ 馬利加南東峰山屋（13 km，8.0 hrs）
+當晚：馬利加南東峰山屋</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.1172,23.5216,3546</coordinates></Point></Placemark>
+<Placemark><name>081 馬西山 3443m（D71）</name><description>第 081 座百岳｜海拔 3443 m｜順路登頂
+D71：馬利加南東峰 ➔ 塔比拉斷崖 ➔ 馬西山 ➔ 喀西帕南山 ➔ 折返馬布谷營地（11 km，7.5 hrs）
+當晚：五星級馬布谷營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.173611,23.484722,3443</coordinates></Point></Placemark>
+<Placemark><name>082 喀西帕南山 3276m（D71）</name><description>第 082 座百岳｜海拔 3276 m｜順路登頂
+D71：馬利加南東峰 ➔ 塔比拉斷崖 ➔ 馬西山 ➔ 喀西帕南山 ➔ 折返馬布谷營地（11 km，7.5 hrs）
+當晚：五星級馬布谷營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.195,23.468888888,3276</coordinates></Point></Placemark>
+<Placemark><name>083 大水窟山 3630m（D72）</name><description>第 083 座百岳｜海拔 3630 m｜順路登頂
+D72：馬布谷營地 ➔ 翻回秀姑坪 ➔ 順路登頂大水窟山 ➔ 大水窟山屋（11 km，7.5 hrs）
+當晚：大水窟山屋</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.0386,23.4738,3630</coordinates></Point></Placemark>
+<Placemark><name>084 達芬尖山 3222m（D73）</name><description>第 084 座百岳｜海拔 3222 m｜順路登頂
+D73：大水窟山屋出發 ➔ 達芬尖山 ➔ 塔芬山 ➔ 塔芬谷山屋（10 km，7.0 hrs）
+當晚：塔芬谷山屋</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.015384,23.435529,3222</coordinates></Point></Placemark>
+<Placemark><name>085 塔芬山 3090m（D73）</name><description>第 085 座百岳｜海拔 3090 m｜順路登頂
+D73：大水窟山屋出發 ➔ 達芬尖山 ➔ 塔芬山 ➔ 塔芬谷山屋（10 km，7.0 hrs）
+當晚：塔芬谷山屋</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.02666667,23.40583333,3090</coordinates></Point></Placemark>
+<Placemark><name>086 轆轆山 3279m（D74）</name><description>第 086 座百岳｜海拔 3279 m｜順路登頂
+D74：塔芬谷 ➔ 轆轆山 ➔ 經轆轆谷山屋 ➔ 輕裝單攻雲峰 ➔ 夜宿雲峰三叉營地（11 km，8.0 hrs）
+當晚：雲峰三叉營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.998253,23.391261,3279</coordinates></Point></Placemark>
+<Placemark><name>087 雲峰 3564m（D74）</name><description>第 087 座百岳｜海拔 3564 m｜輕裝來回
+D74：塔芬谷 ➔ 轆轆山 ➔ 經轆轆谷山屋 ➔ 輕裝單攻雲峰 ➔ 夜宿雲峰三叉營地（11 km，8.0 hrs）
+當晚：雲峰三叉營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.9758,23.3537,3564</coordinates></Point></Placemark>
+<Placemark><name>088 南雙頭山 3356m（D75）</name><description>第 088 座百岳｜海拔 3356 m｜順路登頂
+D75：雲峰三叉營地 ➔ 南雙頭山 ➔ 拉庫音溪山屋 ➔ 直轉布新營地（10 km，7.5 hrs）
+當晚：布新營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.0172,23.3481,3356</coordinates></Point></Placemark>
+<Placemark><name>089 布拉克桑山 3025m（D76）</name><description>第 089 座百岳｜海拔 3025 m｜輕裝來回
+D76：布新營地 ➔ 輕裝單攻來回布拉克桑山 ➔ 取大包拔營 ➔ 桃源營地（15 km，8.5 hrs）
+當晚：桃源營地</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.078994,23.232814,3025</coordinates></Point></Placemark>
+<Placemark><name>090 新康山 3331m（D77）</name><description>第 090 座百岳｜海拔 3331 m｜輕裝來回
+D77：桃源營地 ➔ 輕裝單攻新康山（天宮堡壘）➔ 拔營回走 ➔ 順登三叉山 ➔ 嘉明湖山屋（14 km，8.5 hrs）
+當晚：嘉明湖山屋</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.1275,23.31638889,3331</coordinates></Point></Placemark>
+<Placemark><name>091 三叉山 3496m（D77）</name><description>第 091 座百岳｜海拔 3496 m｜順路登頂
+D77：桃源營地 ➔ 輕裝單攻新康山（天宮堡壘）➔ 拔營回走 ➔ 順登三叉山 ➔ 嘉明湖山屋（14 km，8.5 hrs）
+當晚：嘉明湖山屋</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>121.028888888,23.297222222,3496</coordinates></Point></Placemark>
+<Placemark><name>092 向陽山 3603m（D78）</name><description>第 092 座百岳｜海拔 3603 m｜順路登頂
+D78：嘉明湖山屋 ➔ 向陽山 ➔ 步道下坡出向陽森林遊樂區（10 km，4.0 hrs）
+當晚：向陽營地/利稻民宿</description><styleUrl>#pin-sec-6</styleUrl><Point><coordinates>120.993,23.2842,3603</coordinates></Point></Placemark>
+</Folder>
+<Folder>
+<name>第七大段｜南橫三星 ➔ 南一段 ➔ 萬山神池雙鬼湖 ➔ 北大武山 ➔ 泰武登山口（D80 ～ D92）</name>
+<description>公路橫貫收南橫三星，進涇橋登關山縱走南一段至卑南主山，步入中央山脈南南段傳奇探勘：卑南主山南峰 ➔ 萬山神池 ➔ 大鬼湖 ➔ 霧頭山 ➔ 大武地塹，自北稜登頂第100座百岳【北大武山】，下泰武登山口。 補給：屏東泰武部落（D91 抵達，D92 慶祝整休）</description>
+<Placemark><name>第七大段路線示意</name><styleUrl>#line-sec-7</styleUrl><LineString><tessellate>1</tessellate><coordinates>120.993,23.2842,0 120.959506,23.270797,0 120.940833333,23.251944444,0 120.896972,23.271942,0 120.912,23.2281,0 120.91138889,23.18555556,0 120.87611111,23.15166667,0 120.87416667,23.05111111,0 120.761388888,22.626944444,0 120.8526589,21.9022343,0</coordinates></LineString></Placemark>
+<Placemark><name>093 關山嶺山 3176m（D80）</name><description>第 093 座百岳｜海拔 3176 m｜輕裝來回
+D80：向陽出發 ➔ 南橫公路徒步 10km ➔ 穿過埡口大關山隧道 ➔ 登關山嶺山 ➔ 隧道西口（10 km，4.5 hrs）
+當晚：大關山隧道西口營地</description><styleUrl>#pin-sec-7</styleUrl><Point><coordinates>120.959506,23.270797,3176</coordinates></Point></Placemark>
+<Placemark><name>094 塔關山 3222m（D81）</name><description>第 094 座百岳｜海拔 3222 m｜輕裝來回
+D81：隧道西口 ➔ 南橫公路 ➔ 塔關山 ➔ 進涇橋起登 ➔ 庫哈諾辛山 ➔ 庫哈諾辛山屋（8 km，6.5 hrs）
+當晚：庫哈諾辛山屋</description><styleUrl>#pin-sec-7</styleUrl><Point><coordinates>120.940833333,23.251944444,3222</coordinates></Point></Placemark>
+<Placemark><name>095 庫哈諾辛山 3115m（D81）</name><description>第 095 座百岳｜海拔 3115 m｜順路登頂
+D81：隧道西口 ➔ 南橫公路 ➔ 塔關山 ➔ 進涇橋起登 ➔ 庫哈諾辛山 ➔ 庫哈諾辛山屋（8 km，6.5 hrs）
+當晚：庫哈諾辛山屋</description><styleUrl>#pin-sec-7</styleUrl><Point><coordinates>120.896972,23.271942,3115</coordinates></Point></Placemark>
+<Placemark><name>096 關山 3668m（D82）</name><description>第 096 座百岳｜海拔 3668 m｜順路登頂
+D82：庫哈諾辛山屋 ➔ 登南台首岳關山 ➔ 順降關山南峰草坡 ➔ 海諾南山下營地（8 km，6.0 hrs）
+當晚：海諾南山下營地</description><styleUrl>#pin-sec-7</styleUrl><Point><coordinates>120.912,23.2281,3668</coordinates></Point></Placemark>
+<Placemark><name>097 海諾南山 3175m（D83）</name><description>第 097 座百岳｜海拔 3175 m｜順路登頂
+D83：海諾南營地 ➔ 海諾南山 ➔ 小關山北峰 ➔ 小關山 ➔ 雲馬鞍部營地（9 km，7.0 hrs）
+當晚：雲馬鞍部營地</description><styleUrl>#pin-sec-7</styleUrl><Point><coordinates>120.91138889,23.18555556,3175</coordinates></Point></Placemark>
+<Placemark><name>098 小關山 3249m（D83）</name><description>第 098 座百岳｜海拔 3249 m｜順路登頂
+D83：海諾南營地 ➔ 海諾南山 ➔ 小關山北峰 ➔ 小關山 ➔ 雲馬鞍部營地（9 km，7.0 hrs）
+當晚：雲馬鞍部營地</description><styleUrl>#pin-sec-7</styleUrl><Point><coordinates>120.87611111,23.15166667,3249</coordinates></Point></Placemark>
+<Placemark><name>099 卑南主山 3295m（D84）</name><description>第 099 座百岳｜海拔 3295 m｜順路登頂
+D84：雲馬鞍部 ➔ 馬西巴秀山（石洞營地）➔ 三叉峰 ➔ 卑南主山 ➔ 卑南主山南鞍營地（11 km，8.0 hrs）
+當晚：卑南主山南鞍營地</description><styleUrl>#pin-sec-7</styleUrl><Point><coordinates>120.87416667,23.05111111,3295</coordinates></Point></Placemark>
+<Placemark><name>100 北大武山 3092m（D90）</name><description>第 100 座百岳｜海拔 3092 m｜順路登頂
+D90：★【歷史性一刻】自北稜攀登登頂【100】北大武山！第100座百岳圓滿完登！➔ 檜谷山莊（7 km，6.0 hrs）
+當晚：檜谷山莊</description><styleUrl>#pin-sec-7</styleUrl><Point><coordinates>120.761388888,22.626944444,3092</coordinates></Point></Placemark>
+</Folder>
+<Folder>
+<name>終章｜最南衝刺公路長征：屏東泰武 ➔ 恆春半島 ➔ 鵝鑾鼻燈塔（D93 ～ D96）</name>
+<description>由泰武出山走屏東185縣道沿山公路，銜接台1線、台26線穿過車城、恆春、南灣，直奔台灣最南點鵝鑾鼻燈塔，達成全島1,246公里純徒步百岳一筆書完封！ 補給：恆春半島 / 鵝鑾鼻燈塔（D96 終點撞線）</description>
+<Placemark><name>終章路線示意</name><styleUrl>#line-sec-8</styleUrl><LineString><tessellate>1</tessellate><coordinates>120.761388888,22.626944444,0 120.8526589,21.9022343,0</coordinates></LineString></Placemark>
+<Placemark><name>終點｜鵝鑾鼻燈塔（D96）</name><description>台灣最南點，一筆書完封。</description><styleUrl>#pin-sec-8</styleUrl><Point><coordinates>120.8526589,21.9022343,0</coordinates></Point></Placemark>
+</Folder>
+</Document></kml>
