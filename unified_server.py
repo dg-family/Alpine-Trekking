@@ -159,7 +159,7 @@ def index():
                 <div class="section">
                     <h2>地圖與導航</h2>
                     <div class="link-grid">
-                        <a href="/map-test.html" class="link-card">
+                        <a href="/map_test_simple.html" class="link-card">
                             <h3>🗺️ 地圖測試</h3>
                             <p>測試地圖功能和基本導航</p>
                         </a>
@@ -167,7 +167,7 @@ def index():
                             <h3>📋 行程表</h3>
                             <p>查看完整的行程安排和路線規劃</p>
                         </a>
-                        <a href="/supplies.html" class="link-card">
+                        <a href="/central_mountain_range.html#supplies" class="link-card">
                             <h3>📦 補給點</h3>
                             <p>查看補給點位置和相關信息</p>
                         </a>
@@ -208,20 +208,20 @@ def test_generator():
     """測試頁面"""
     return send_from_directory('.', 'test_generator.html')
 
-@app.route('/map-test.html')
+@app.route('/map_test_simple.html')
 def map_test():
     """地圖測試頁面"""
-    return send_from_directory('.', 'map-test.html')
+    return send_from_directory('.', 'map_test_simple.html')
 
 @app.route('/index.html')
 def index_html():
     """行程表頁面"""
     return send_from_directory('.', 'index.html')
 
-@app.route('/supplies.html')
+@app.route('/central_mountain_range.html#supplies')
 def supplies():
     """補給點頁面"""
-    return send_from_directory('.', 'supplies.html')
+    return send_from_directory('.', 'central_mountain_range.html#supplies')
 
 @app.route('/trail.json')
 def trail_data():
@@ -413,9 +413,9 @@ def not_found(error):
             '/trail_generator.html',
             '/trail.html',
             '/test_generator.html',
-            '/map-test.html',
+            '/map_test_simple.html',
             '/index.html',
-            '/supplies.html'
+            '/central_mountain_range.html#supplies'
         ]
     }), 404
 
@@ -432,7 +432,7 @@ def main():
     parser = argparse.ArgumentParser(description='中央山脈步道路線系統 - 統一服務器')
     parser.add_argument('--port', '-p', type=int, default=DEFAULT_PORT, 
                        help=f'服務器端口 (預設: {DEFAULT_PORT})')
-    parser.add_argument('--host', type=str, default='0.0.0.0',
+    parser.add_argument('--host', type=str, default='127.0.0.1',
                        help='服務器主機 (預設: 0.0.0.0)')
     parser.add_argument('--debug', action='store_true',
                        help='啟用調試模式')
@@ -447,9 +447,9 @@ def main():
     print(f"   - 主頁面: http://localhost:{args.port}/")
     print(f"   - 路線生成器: http://localhost:{args.port}/trail_generator.html")
     print(f"   - 路線查看器: http://localhost:{args.port}/trail.html")
-    print(f"   - 地圖測試: http://localhost:{args.port}/map-test.html")
+    print(f"   - 地圖測試: http://localhost:{args.port}/map_test_simple.html")
     print(f"   - 行程表: http://localhost:{args.port}/index.html")
-    print(f"   - 補給點: http://localhost:{args.port}/supplies.html")
+    print(f"   - 補給點: http://localhost:{args.port}/central_mountain_range.html#supplies")
     print(f"\n🔧 功能特色:")
     print(f"   - 靜態文件服務 (CORS 支援)")
     print(f"   - 路線生成 API")

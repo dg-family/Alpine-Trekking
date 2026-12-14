@@ -123,4 +123,4 @@ if __name__ == '__main__':
     print(f"🛣️  路線生成: http://localhost:{port}/generate_trail")
     print("\n按 Ctrl+C 停止服務器")
     
-    app.run(host='0.0.0.0', port=port, debug=True)
+    app.run(host='127.0.0.1', port=port, debug=False)

@@ -5,9 +5,9 @@
     "hiking_days": 88,
     "rest_days": 8,
     "total_peaks": 100,
-    "total_distance": 1285,
-    "high_mountain_distance": 835,
-    "road_distance": 450,
+    "total_distance": 1246,
+    "high_mountain_distance": 943,
+    "road_distance": 303,
     "max_daily_hours": "9.5 hrs",
     "avg_daily_hours": "7.4 hrs",
     "resupply_points": 8
@@ -17,7 +17,7 @@
       "id": "sec-0",
       "name": "序章",
       "title": "北端公路起步段：富貴角燈塔 ➔ 大雪山森林遊樂區",
-      "badge": "公路徒步 235km",
+      "badge": "公路徒步 212km",
       "days_range": "D1 ～ D9",
       "desc": "由台灣極北點富貴角燈塔出發，沿西濱公路南下，經淡水、桃園、新竹、苗栗、台中豐原至東勢，沿大雪山林道（200號林道）一路拔升至海拔 2,560m 小雪山資訊站。",
       "resupply": "東勢區（大雪山林道 0K）採買整備",
@@ -97,9 +97,9 @@
       "id": "sec-8",
       "name": "終章",
       "title": "最南衝刺公路長征：屏東泰武 ➔ 恆春半島 ➔ 鵝鑾鼻燈塔",
-      "badge": "公路長征 85km",
+      "badge": "公路長征 91km",
       "days_range": "D93 ～ D96",
-      "desc": "由泰武出山走屏東185縣道沿山公路，銜接台1線、台26線穿過車城、恆春、南灣，直奔台灣最南點鵝鑾鼻燈塔，達成全島1,285公里純徒步百岳一筆書完封！",
+      "desc": "由泰武出山走屏東185縣道沿山公路，銜接台1線、台26線穿過車城、恆春、南灣，直奔台灣最南點鵝鑾鼻燈塔，達成全島1,246公里純徒步百岳一筆書完封！",
       "resupply": "恆春半島 / 鵝鑾鼻燈塔（D96 終點撞線）",
       "peaks_count": 0
     }

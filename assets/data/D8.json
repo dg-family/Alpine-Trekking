@@ -40,52 +40,52 @@
     {
       "from": "光被八表紀念碑",
       "to": "卡賀爾山",
-      "distance": 1.0,
+      "distance": 0.86,
       "time": 170,
       "description": "光被八表紀念碑 → 卡賀爾山"
     },
     {
       "from": "卡賀爾山",
       "to": "能高山",
-      "distance": 4.7,
+      "distance": 4.04,
       "time": 160,
       "description": "卡賀爾山 → 能高山"
     },
     {
       "from": "能高山",
       "to": "台灣池營地",
-      "distance": 1.1,
+      "distance": 0.95,
       "time": 35,
       "description": "能高山 → 台灣池營地"
     },
     {
       "from": "台灣池營地",
       "to": "大陸池營地",
-      "distance": 1.4,
+      "distance": 1.2,
       "time": 30,
       "description": "台灣池營地 → 大陸池營地"
     },
     {
       "from": "大陸池營地",
       "to": "能高南峰北嶺",
-      "distance": 1.3,
+      "distance": 1.12,
       "time": 165,
       "description": "大陸池營地 → 能高南峰北嶺"
     },
     {
       "from": "能高南峰北嶺",
       "to": "南峰岔路口",
-      "distance": 1.2,
+      "distance": 1.03,
       "time": 85,
       "description": "能高南峰北嶺 → 南峰岔路口"
     }
   ],
   "metadata": {
     "track_source": "OpenStreetMap hiking paths (D8 graph-split)",
-    "total_distance_km": 10.7,
+    "total_distance_km": 9.2,
     "total_time_min": 645,
-  "segments": [
-    {
+    "segments": [
+      {
         "trackPoints": "trackPoints1",
         "way_ids": [
           234430102,
@@ -148,7 +148,8 @@
         "method": "osm-graph-split",
         "track_km": 1.03
       }
-    ]
+    ],
+    "distance_note": "2026-12-14 修正：分段距離統一改依軌跡實長，與全資料集慣例一致；工時保留上河標準。"
   },
   "trackPoints1": [
     {

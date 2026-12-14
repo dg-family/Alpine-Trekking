@@ -50,14 +50,14 @@
     {
       "from": "南峰岔路口",
       "to": "能高山南峰",
-      "distance": 0.1,
+      "distance": 0.05,
       "time": 5,
       "description": "南峰岔路口 → 能高山南峰"
     },
     {
       "from": "能高山南峰",
       "to": "南峰岔路口",
-      "distance": 0.1,
+      "distance": 0.05,
       "time": 3,
       "description": "能高山南峰 → 南峰岔路口"
     },
@@ -113,7 +113,7 @@
   ],
   "metadata": {
     "track_source": "OpenStreetMap hiking paths (D9 refined corridor split)",
-    "total_distance_km": 11.5,
+    "total_distance_km": 11.4,
     "total_time_min": 628,
     "segments": [
       {

@@ -178,4 +178,4 @@ if __name__ == '__main__':
     print("   - 路線查看器: http://localhost:5001/trail.html")
     print("\n按 Ctrl+C 停止服務器")
     
-    app.run(host='0.0.0.0', port=5001, debug=True)
+    app.run(host='127.0.0.1', port=5001, debug=False)

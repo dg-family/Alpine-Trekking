@@ -24,6 +24,16 @@
       "osm_node": 10839281050
     },
     {
+      "name": "奇萊南峰岔路",
+      "lat": 24.0558638,
+      "lon": 121.2853298
+    },
+    {
+      "name": "南華山岔路",
+      "lat": 24.0504987,
+      "lon": 121.2841044
+    },
+    {
       "name": "天池山莊",
       "lat": 24.0453283,
       "lon": 121.2796478,
@@ -34,72 +44,62 @@
       "lat": 24.0282173,
       "lon": 121.2795283,
       "osm_node": 2419444455
-    },
-    {
-      "name": "奇萊南峰岔路",
-      "lat": 24.0558638,
-      "lon": 121.2853298
-    },
-    {
-      "name": "南華山岔路",
-      "lat": 24.0504987,
-      "lon": 121.2841044
     }
   ],
   "segments": [
     {
       "from": "奇萊山屋營地",
       "to": "奇萊主山",
-      "distance": 3.6,
+      "distance": 3.26,
       "time": 150,
       "description": "奇萊山屋營地 → 奇萊主山（奇萊主峰步道主徑來回）"
     },
     {
       "from": "奇萊主山",
       "to": "卡羅樓山",
-      "distance": 2.5,
+      "distance": 1.68,
       "time": 180,
       "description": "奇萊主山 → 卡羅樓山"
     },
     {
       "from": "卡羅樓山",
       "to": "奇萊裡山",
-      "distance": 3.0,
+      "distance": 2.65,
       "time": 200,
       "description": "卡羅樓山 → 奇萊裡山"
     },
     {
       "from": "奇萊裡山",
       "to": "奇萊南峰岔路",
-      "distance": 2.6,
+      "distance": 2.48,
       "time": 70,
       "description": "奇萊裡山 → 奇萊南峰岔路"
     },
     {
       "from": "奇萊南峰岔路",
       "to": "南華山岔路",
-      "distance": 0.7,
+      "distance": 0.69,
       "time": 20,
       "description": "奇萊南峰岔路 → 南華山岔路"
     },
     {
       "from": "南華山岔路",
       "to": "天池山莊",
-      "distance": 1.2,
+      "distance": 1.06,
       "time": 30,
       "description": "南華山岔路 → 天池山莊"
     },
     {
       "from": "天池山莊",
       "to": "光被八表紀念碑",
-      "distance": 2.5,
+      "distance": 2.78,
       "time": 40,
       "description": "天池山莊 → 光被八表紀念碑"
     }
   ],
   "metadata": {
     "track_source": "OpenStreetMap (D7 qilai/nenggao trails)",
-    "total_distance_km": 16.1,
+    "total_distance_km": 14.6,
     "total_time_min": 690,
     "segments": [
       {
@@ -175,7 +175,8 @@
         "method": "osm-single-way",
         "track_km": 2.78
       }
-    ]
+    ],
+    "distance_note": "2026-12-14 修正：分段距離統一改依軌跡實長，與全資料集慣例一致；工時保留上河標準。"
   },
   "trackPoints1": [
     {
